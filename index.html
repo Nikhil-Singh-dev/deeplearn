@@ -1,0 +1,46 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Yoga AI Trainer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Yoga AI Trainer</h1>
+  <div class="dropdown">
+    <button class="dropbtn">Select an Image</button>
+    <div class="dropdown-content" id="imageList">
+        <!-- Images will be inserted here dynamically -->
+    </div>
+</div>
+<div class="emage">
+<img id="bigImage" class="big-image" src="yoga1.jpg" alt="Selected Image">
+
+
+  <video id="video" width="570" height="470" autoplay></video>
+  <canvas id="canvas" width="570" height="470"></canvas>
+  <div id="feedback"></div>
+  <div id="timerDisplay">Time: 0s</div>
+
+</div>
+
+
+
+  <!-- Scripts -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/pose-detection"></script>
+  <script src="script1.js"></script>-->
+
+
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/pose-detection"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-core"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-converter"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl"></script>
+<script src="script1.js"></script>
+
+</body>
+</html>
